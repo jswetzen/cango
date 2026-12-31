@@ -1,6 +1,6 @@
 import { readFile } from "node:fs/promises";
 import { parse as parseYaml } from "yaml";
-import type { ZodType, ZodTypeDef } from "zod";
+import type { ZodType } from "zod";
 import {
   buildFamily,
   checkReferences,
@@ -57,7 +57,7 @@ function readArgs(argv: string[]): {
 async function parseFile<T>(
   path: string,
   file: "family" | "rules",
-  schema: ZodType<T, ZodTypeDef, unknown>,
+  schema: ZodType<T>,
 ): Promise<Parsed<T>> {
   let text: string;
   try {
