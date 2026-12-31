@@ -129,8 +129,8 @@ const retractRuleParams = z.object({
   reason: z.string().optional(),
 });
 
-// `.default({})` so a no-args `listRules` call (params undefined) is accepted.
-const listRulesParams = z.object({ include_retracted: z.boolean().default(false) }).default({});
+// `.prefault({})` so a no-args `listRules` call (params undefined) is accepted.
+const listRulesParams = z.object({ include_retracted: z.boolean().default(false) }).prefault({});
 
 type Handler = (ctx: RpcContext, params: unknown) => unknown | Promise<unknown>;
 

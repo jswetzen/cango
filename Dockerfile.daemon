@@ -11,7 +11,7 @@
 # reads the workspace layout from the root package.json "workspaces" field
 # and migrates the committed pnpm-lock.yaml on install.
 
-FROM docker.io/oven/bun:1.1.38-slim AS base
+FROM docker.io/oven/bun:1.4.5-slim AS base
 WORKDIR /app
 
 # ca-certificates so bun can fetch from the npm registry over TLS.

@@ -20,12 +20,13 @@
   },
   "dependencies": {
     "@cango/core": "workspace:*",
-    "node-ical": "0.20.1",
+    "node-ical": "0.22.1",
     "rrule": "2.8.1"
   },
   "devDependencies": {
     "@types/node": "20.16.11",
     "typescript": "5.6.3",
-    "vitest": "2.1.4"
+    "vite": "8.4.6",
+    "vitest": "5.1.2"
   }
 }
